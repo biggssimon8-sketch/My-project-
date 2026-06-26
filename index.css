@@ -1,0 +1,38 @@
+body {
+  background: linear-gradient(135deg, gray, purple);
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a.active { border-bottom: 3px solid white; }
+
+.container {
+  padding: 80px 20px;
+}
+
+h1 { font-size: 48px; margin-bottom: 20px; }
+
+button {
+  background: orange;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 25px;
+  font-size: 18px;
+  cursor: pointer;
+}
